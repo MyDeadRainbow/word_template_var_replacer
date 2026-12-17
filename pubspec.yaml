@@ -1,0 +1,17 @@
+name: word_template_var_replacer
+description: Replaces variables in Word document templates.
+version: 0.0.1
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.12.2
+
+# Add regular dependencies here.
+dependencies:
+  archive: ^4.7.1
+  args: ^2.7.0
+  xml: ^7.2.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
